@@ -12,7 +12,7 @@
 
 ### A coordinated pipeline of specialized AI agents — Planner, Researcher, and Writer — that autonomously delivers deep, structured research reports from a single query.
 
-*Drop in a topic. Get back a fully researched, well-structured report — planned, searched, and written autonomously. Use it from the terminal, or chat with it in the browser.*
+*Drop in a topic. Get back a fully researched, well-structured report — planned, searched, and written autonomously. Use it from the terminal, or chat with it in the browser*
 
 > 💸 **Runs entirely on free tiers** — Gemini API and Tavily both offer free tiers generous enough for personal use.
 
